@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Radar — Real deals, checked Nov 27, 2026</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder. Every deal was checked at its store on Nov 27, 2026, with sale price, usual price, discount and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BLACK FRIDAY &middot; CYBER MONDAY &middot; 2026</p>
+    <h1>Deal Radar</h1>
+    <p class="tagline">Real deals, checked at the store today — with the receipt to prove it.</p>
+    <p class="checked-line">Every price on this page was read on <strong>Nov 27, 2026</strong>. Each card names where its price was read and when.</p>
+  </div>
+</header>
+
+<main id="app" class="page">
+  <section class="stats" id="stats" aria-label="Board summary"></section>
+
+  <section class="controls" aria-label="Search and filter deals">
+    <div class="control-row">
+      <label class="search-box">
+        <span class="sr-only">Search deals</span>
+        <input id="search" type="search" placeholder="Search a product, store or category…" autocomplete="off">
+      </label>
+      <label class="control">
+        <span>Store</span>
+        <select id="store-filter"></select>
+      </label>
+      <label class="control">
+        <span>Discount</span>
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label class="control">
+        <span>Sort by</span>
+        <select id="sort">
+          <option value="discount">Biggest discount first</option>
+          <option value="savings">Biggest saving ($) first</option>
+          <option value="price-asc">Lowest sale price first</option>
+          <option value="price-desc">Highest sale price first</option>
+        </select>
+      </label>
+    </div>
+    <div class="chip-row" id="category-chips" role="group" aria-label="Filter by category"></div>
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+  </section>
+
+  <section id="deal-list" class="deal-grid" aria-label="Deals"></section>
+  <section id="deal-detail" class="detail" hidden aria-label="Deal detail"></section>
+</main>
+
+<footer class="footnote">
+  <h2>How this board is built</h2>
+  <p>An agent read each price at the store named on the card, or in a deals roundup that names that store, on Nov 27, 2026. The “usual price” is the store’s own list price; the discount is computed from the two prices, so the math always adds up. The verdict is a plain read of the discount depth — a deep cut is a strong deal, a small cut is a routine sale — and the evidence line on each card says what backs it. Prices move fast on Black Friday: always confirm the price on the store page before you buy.</p>
+  <p class="fine">Deal Radar is an independent board built for make.fun’s Black Friday deal finder bounty. It is not affiliated with any store named here. Store links open the store’s own site.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
